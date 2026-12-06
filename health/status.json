@@ -1,10 +1,10 @@
 {
-  "ok": true,
-  "checked_at": "2026-11-29T14:02:14Z",
+  "ok": false,
+  "checked_at": "2026-12-06T14:17:07Z",
   "supabase": {
-    "ok": true,
-    "http": 206,
-    "rows": 21
+    "ok": false,
+    "http": 0,
+    "rows": 0
   },
   "site": {
     "ok": true,
